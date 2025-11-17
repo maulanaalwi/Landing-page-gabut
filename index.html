@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Orang Munafik - Mengenal dan Memahami Kemunafikan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'bounce-slow': 'bounce 2s infinite',
+                        'pulse-slow': 'pulse 3s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(50px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-violet-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/20 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                    Orang Munafik
+                </h1>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#definisi" class="hover:text-purple-300 transition-colors duration-300">Definisi</a>
+                    <a href="#karakteristik" class="hover:text-purple-300 transition-colors duration-300">Karakteristik</a>
+                    <a href="#contoh" class="hover:text-purple-300 transition-colors duration-300">Contoh</a>
+                    <a href="#tips" class="hover:text-purple-300 transition-colors duration-300">Tips</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-purple-900/50 to-black/50"></div>
+        <div class="absolute inset-0">
+            <img src="https://mgx.dev/api/v1/files/view?path=/chats/8ca7cfb63d5b4cc7ac37fb07475b4348/workspace/html_template/public/assets/hero-banner-hypocrisy.jpg&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NjU5NDUwMzQsInVzZXJfaWQiOjM4MTU3OCwiZW1haWwiOiJhbHdpODQyNzlAZ21haWwuY29tIn0.huRL0vqq67ZR3uLMM8m5K4pRTOCLvk8bCEGXSoAPwIs" alt="Hero Banner" class="w-full h-full object-cover opacity-30">
+        </div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="hero-content opacity-0">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-pink-400 to-red-400 bg-clip-text text-transparent">
+                    Orang Munafik
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                    Memahami dan mengenali perilaku kemunafikan dalam kehidupan sehari-hari
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="scrollToSection('definisi')" class="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full font-semibold hover:from-purple-700 hover:to-pink-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-purple-500/25">
+                        Pelajari Lebih Lanjut
+                    </button>
+                    <button onclick="scrollToSection('tips')" class="px-8 py-4 border-2 border-purple-400 rounded-full font-semibold hover:bg-purple-400 hover:text-black transition-all duration-300">
+                        Tips Menghadapi
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-1/4 left-10 w-20 h-20 bg-purple-500/20 rounded-full animate-bounce-slow"></div>
+        <div class="absolute bottom-1/4 right-10 w-16 h-16 bg-pink-500/20 rounded-full animate-pulse-slow"></div>
+        <div class="absolute top-1/2 left-1/4 w-12 h-12 bg-violet-500/20 rounded-full animate-bounce-slow" style="animation-delay: 1s;"></div>
+    </section>
+
+    <!-- Definisi Section -->
+    <section id="definisi" class="py-20 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-content opacity-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+                    Apa itu Orang Munafik?
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white/5 backdrop-blur-sm rounded-3xl p-8 md:p-12 border border-white/10 section-content opacity-0">
+                    <p class="text-lg md:text-xl leading-relaxed text-gray-300 mb-8">
+                        <span class="text-2xl font-bold text-purple-400">Munafik</span> adalah sikap atau perilaku seseorang yang menampilkan diri berbeda dari apa yang sebenarnya ia yakini atau rasakan. Orang munafik sering kali menunjukkan wajah palsu, berkata satu hal tetapi melakukan hal yang berlawanan.
+                    </p>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-gradient-to-br from-purple-600/20 to-pink-600/20 rounded-2xl p-6 border border-purple-400/20">
+                            <h3 class="text-xl font-bold mb-4 text-purple-300">Ciri Utama</h3>
+                            <ul class="space-y-3 text-gray-300">
+                                <li class="flex items-center"><span class="w-2 h-2 bg-purple-400 rounded-full mr-3"></span>Inkonsistensi antara ucapan dan tindakan</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-purple-400 rounded-full mr-3"></span>Menampilkan persona palsu</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-purple-400 rounded-full mr-3"></span>Manipulatif dalam hubungan</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-gradient-to-br from-blue-600/20 to-teal-600/20 rounded-2xl p-6 border border-blue-400/20">
+                            <h3 class="text-xl font-bold mb-4 text-blue-300">Dampak Negatif</h3>
+                            <ul class="space-y-3 text-gray-300">
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-400 rounded-full mr-3"></span>Merusak kepercayaan</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-400 rounded-full mr-3"></span>Menciptakan konflik</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-400 rounded-full mr-3"></span>Menghambat hubungan yang sehat</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Karakteristik Section -->
+    <section id="karakteristik" class="py-20 bg-black/20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-content opacity-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
+                    Karakteristik Orang Munafik
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-green-400 to-blue-400 mx-auto mb-8"></div>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Kenali ciri-ciri perilaku munafik yang sering muncul dalam kehidupan sehari-hari
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="characteristic-card bg-gradient-to-br from-red-500/10 to-pink-500/10 rounded-2xl p-6 border border-red-400/20 hover:border-red-400/40 transition-all duration-300 hover:transform hover:scale-105 opacity-0">
+                    <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🎭</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-red-300">Dua Wajah</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Menampilkan sikap yang berbeda kepada orang yang berbeda, bergantung pada keuntungan yang bisa didapat.
+                    </p>
+                </div>
+
+                <div class="characteristic-card bg-gradient-to-br from-orange-500/10 to-yellow-500/10 rounded-2xl p-6 border border-orange-400/20 hover:border-orange-400/40 transition-all duration-300 hover:transform hover:scale-105 opacity-0">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-yellow-500 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🗣️</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-orange-300">Ucapan vs Tindakan</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Sering berjanji atau berkomitmen tetapi tidak pernah menepati atau melakukan hal yang berlawanan.
+                    </p>
+                </div>
+
+                <div class="characteristic-card bg-gradient-to-br from-green-500/10 to-teal-500/10 rounded-2xl p-6 border border-green-400/20 hover:border-green-400/40 transition-all duration-300 hover:transform hover:scale-105 opacity-0">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-500 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🎯</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-green-300">Manipulatif</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Menggunakan orang lain untuk kepentingan pribadi dengan cara yang tidak jujur atau menyesatkan.
+                    </p>
+                </div>
+
+                <div class="characteristic-card bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-2xl p-6 border border-blue-400/20 hover:border-blue-400/40 transition-all duration-300 hover:transform hover:scale-105 opacity-0">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">👑</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-300">Ego Tinggi</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Sulit menerima kritik, selalu merasa benar, dan enggan mengakui kesalahan yang telah diperbuat.
+                    </p>
+                </div>
+
+                <div class="characteristic-card bg-gradient-to-br from-purple-500/10 to-pink-500/10 rounded-2xl p-6 border border-purple-400/20 hover:border-purple-400/40 transition-all duration-300 hover:transform hover:scale-105 opacity-0">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🎪</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-purple-300">Drama Queen/King</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Suka menciptakan drama atau konflik untuk menarik perhatian atau mengalihkan fokus dari kesalahannya.
+                    </p>
+                </div>
+
+                <div class="characteristic-card bg-gradient-to-br from-indigo-500/10 to-blue-500/10 rounded-2xl p-6 border border-indigo-400/20 hover:border-indigo-400/40 transition-all duration-300 hover:transform hover:scale-105 opacity-0">
+                    <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-blue-500 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🔍</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-indigo-300">Mencari Kambing Hitam</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Selalu menyalahkan orang lain ketika terjadi masalah, tidak pernah mau bertanggung jawab atas tindakannya.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contoh Section -->
+    <section id="contoh" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-content opacity-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-yellow-400 to-red-400 bg-clip-text text-transparent">
+                    Contoh dalam Kehidupan Sehari-hari
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-yellow-400 to-red-400 mx-auto mb-8"></div>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Situasi nyata dimana perilaku munafik sering muncul
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="example-card bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-purple-400/30 transition-all duration-300 opacity-0">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-red-500 to-pink-500 rounded-xl flex items-center justify-center mr-4">
+                            <span class="text-xl">💼</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-red-300">Di Tempat Kerja</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-red-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Berpura-pura mendukung ide rekan kerja di depan mereka, tetapi mengkritik di belakang</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-red-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Mengklaim kredit atas pekerjaan orang lain saat berhasil, tetapi menyalahkan orang lain saat gagal</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-red-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Berbicara tentang pentingnya kerja tim tetapi selalu mementingkan diri sendiri</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="example-card bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-blue-400/30 transition-all duration-300 opacity-0">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-teal-500 rounded-xl flex items-center justify-center mr-4">
+                            <span class="text-xl">👥</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-blue-300">Dalam Pertemanan</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Bersikap manis di depan teman tetapi membicarakan keburukan mereka kepada orang lain</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Hanya menghubungi ketika membutuhkan bantuan, tetapi menghilang saat diminta tolong</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Berjanji akan datang ke acara penting teman tetapi tidak pernah menepati</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="example-card bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-green-400/30 transition-all duration-300 opacity-0">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center mr-4">
+                            <span class="text-xl">💬</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-green-300">Di Media Sosial</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Memposting tentang pentingnya kejujuran tetapi sering berbohong dalam kehidupan nyata</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Menampilkan kehidupan yang sempurna padahal kenyataannya jauh berbeda</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Mengkritik perilaku orang lain tetapi melakukan hal yang sama atau lebih buruk</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="example-card bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-purple-400/30 transition-all duration-300 opacity-0">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-violet-500 rounded-xl flex items-center justify-center mr-4">
+                            <span class="text-xl">❤️</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-purple-300">Dalam Hubungan</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-purple-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Berkata mencintai pasangan tetapi tidak menunjukkan komitmen dalam tindakan</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-purple-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Menuntut kesetiaan dari pasangan tetapi tidak setia pada mereka</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-purple-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Berjanji akan berubah tetapi terus mengulangi kesalahan yang sama</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="py-20 bg-black/20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-content opacity-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">
+                    Tips Mengenali & Menghadapi
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 to-cyan-400 mx-auto mb-8"></div>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Strategi praktis untuk mengidentifikasi dan menangani orang munafik dalam hidup Anda
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 mb-16">
+                <div class="tips-card bg-gradient-to-br from-emerald-500/10 to-teal-500/10 rounded-3xl p-8 border border-emerald-400/20 opacity-0">
+                    <h3 class="text-3xl font-bold mb-8 text-emerald-300 flex items-center">
+                        <span class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-teal-500 rounded-xl flex items-center justify-center mr-4">
+                            🔍
+                        </span>
+                        Cara Mengenali
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-emerald-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-emerald-200">Perhatikan Konsistensi</h4>
+                            <p class="text-gray-300">Amati apakah ucapan dan tindakan mereka sejalan dalam berbagai situasi dan waktu.</p>
+                        </div>
+                        
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-emerald-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-emerald-200">Dengarkan Intuisi</h4>
+                            <p class="text-gray-300">Percayai perasaan tidak nyaman yang muncul saat berinteraksi dengan mereka.</p>
+                        </div>
+                        
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-emerald-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-emerald-200">Cek dengan Orang Lain</h4>
+                            <p class="text-gray-300">Tanyakan pengalaman orang lain yang juga berinteraksi dengan mereka.</p>
+                        </div>
+                        
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-emerald-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-emerald-200">Perhatikan Pola</h4>
+                            <p class="text-gray-300">Lihat apakah perilaku munafik mereka terjadi berulang kali dalam situasi serupa.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tips-card bg-gradient-to-br from-cyan-500/10 to-blue-500/10 rounded-3xl p-8 border border-cyan-400/20 opacity-0">
+                    <h3 class="text-3xl font-bold mb-8 text-cyan-300 flex items-center">
+                        <span class="w-10 h-10 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-xl flex items-center justify-center mr-4">
+                            🛡️
+                        </span>
+                        Cara Menghadapi
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-cyan-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-cyan-200">Tetap Tenang</h4>
+                            <p class="text-gray-300">Jangan terpancing emosi. Pertahankan ketenangan dan objektivitas dalam menghadapi mereka.</p>
+                        </div>
+                        
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-cyan-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-cyan-200">Batasi Interaksi</h4>
+                            <p class="text-gray-300">Kurangi kontak dan hindari berbagi informasi pribadi yang sensitif.</p>
+                        </div>
+                        
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-cyan-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-cyan-200">Dokumentasikan</h4>
+                            <p class="text-gray-300">Catat interaksi penting, terutama jika dalam konteks profesional.</p>
+                        </div>
+                        
+                        <div class="tip-item bg-white/5 rounded-2xl p-6 border border-cyan-400/10">
+                            <h4 class="text-xl font-semibold mb-3 text-cyan-200">Fokus pada Diri Sendiri</h4>
+                            <p class="text-gray-300">Jangan mencoba mengubah mereka. Fokus pada perlindungan dan kesejahteraan diri sendiri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="text-center section-content opacity-0">
+                <div class="bg-gradient-to-r from-purple-600/20 to-pink-600/20 rounded-3xl p-8 border border-purple-400/20 max-w-4xl mx-auto">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-purple-300">Ingatlah Selalu</h3>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        Mengenali dan menghadapi orang munafik adalah keterampilan penting untuk menjaga kesehatan mental dan hubungan yang sehat. Jangan biarkan perilaku mereka mempengaruhi kebahagiaan dan kedamaian hidup Anda.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <button onclick="scrollToTop()" class="px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full font-semibold hover:from-purple-700 hover:to-pink-700 transform hover:scale-105 transition-all duration-300">
+                            Kembali ke Atas
+                        </button>
+                        <button onclick="shareWebsite()" class="px-6 py-3 border-2 border-purple-400 rounded-full font-semibold hover:bg-purple-400 hover:text-black transition-all duration-300">
+                            Bagikan Website
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-black/40 border-t border-white/10">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-8">
+                <h3 class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-4">
+                    Orang Munafik
+                </h3>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Website edukatif untuk membantu memahami dan mengenali perilaku kemunafikan dalam kehidupan sehari-hari.
+                </p>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8">
+                <p class="text-gray-500">
+                    © 2024 Orang Munafik Website. Dibuat untuk tujuan edukasi dan kesadaran sosial.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
